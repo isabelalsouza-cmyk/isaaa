@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro com API-CEP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Cadastro de Usuário</h1>
+
+    <fieldset>
+        <legend>Dados Pessoais</legend>
+        <label>Nome:</label>
+        <input type="text" id="nome"><br>
+        
+        <label>Sobrenome:</label>
+        <input type="text" id="sobrenome"><br>
+        
+        <label>RG:</label>
+        <input type="text" id="rg"><br>
+        
+        <label>Data de Nascimento:</label>
+        <input type="date" id="nascimento"><br>
+        
+        <label>Estado Civil:</label>
+        <select id="estadoCivil">
+            <option value="">Selecione</option>
+            <option>Solteiro(a)</option>
+            <option>Casado(a)</option>
+            <option>Divorciado(a)</option>
+            <option>Viúvo(a)</option>
+        </select><br>
+        
+        <label>CPF:</label>
+        <input type="text" id="cpf"><br>
+        
+        <label>Escolaridade:</label>
+        <input type="text" id="escolaridade"><br>
+        
+        <label>E-mail:</label>
+        <input type="email" id="email"><br>
+        
+        <label>Telefone:</label>
+        <input type="tel" id="telefone"><br>
+    </fieldset>
+
+    <fieldset>
+        <legend>Endereço</legend>
+        <label for="cep">CEP:</label>
+        <input type="text" id="cep" maxlength="8" autocomplete="off"><br>
+        
+        <label for="rua">Rua:</label>
+        <input type="text" id="rua" readonly><br>
+        
+        <label for="numero">Número:</label>
+        <input type="text" id="numero"><br>
+        
+        <label for="bairro">Bairro:</label>
+        <input type="text" id="bairro" readonly><br>
+        
+        <label for="cidade">Cidade:</label>
+        <input type="text" id="cidade" readonly><br>
+        
+        <label for="estado">Estado:</label>
+        <input type="text" id="estado" readonly><br>
+        
+        <label for="regiao">Região:</label>
+        <input type="text" id="regiao" readonly><br>
+        
+        <label for="ddd">DDD:</label>
+        <input type="text" id="ddd" readonly><br>
+    </fieldset>
+
+    <div style="text-align: center;">
+        <button onclick="cadastrar()">Cadastrar</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
